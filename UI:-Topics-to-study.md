@@ -3,7 +3,7 @@
 - [ ] [React components that implement Google's Material Design.]( https://github.com/callemall/material-ui) -> needs to be tested also
 - [ ] [polymer with react - Google Search](https://www.google.fr/search?ei=7gYPWunJMefFgAbB_L3YCQ&q=polymer+with+react&oq=polymer+with+react&gs_l=psy-ab.3..0j0i30k1l2j0i5i30k1j0i8i30k1l5.215113.216899.0.217469.3.3.0.0.0.0.114.297.2j1.3.0....0...1.1.64.psy-ab..0.3.295...0i7i30k1j0i13k1j0i13i30k1j0i13i5i30k1.0.A_ywycXqhFs)
 - [ ] [jscissr/react-polymer: Use Polymer elements in React](https://github.com/jscissr/react-polymer)
-- [ ] [Polymer vs. React](https://www.upwork.com/hiring/development/polymer-vs-react/)
+- [x] [Polymer vs. React](https://www.upwork.com/hiring/development/polymer-vs-react/): it is possible to mix polymer elements with React of course!!
 - [ ] https://www.webcomponents.org/
 - [ ] https://www.polymer-project.org/
 - [ ] https://www.webcomponents.org/community/articles/a-quick-polymer-introduction
