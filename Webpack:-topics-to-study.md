@@ -1,0 +1,7 @@
+* [Build performance guide](https://webpack.js.org/guides/build-performance/)
+* [Webpack plugins](https://webpack.js.org/plugins/)
+* [Tree shaking](https://webpack.js.org/guides/tree-shaking/)
+* [Code Splitting](https://webpack.js.org/guides/code-splitting/)
+* [Lazy Loading](https://webpack.js.org/guides/lazy-loading/)
+* [Webpack bundle Analyser(plugin & cli)](https://www.npmjs.com/package/webpack-bundle-analyzer)
+* [React + Babel + Webpack](https://scotch.io/tutorials/setup-a-react-environment-using-webpack-and-babel)
