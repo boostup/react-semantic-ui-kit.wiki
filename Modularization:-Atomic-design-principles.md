@@ -13,7 +13,7 @@ This approach brings the following advantanges:
 
 ![](http://atomicdesign.bradfrost.com/images/content/lego-4.png)
 
-# The decision process used to manage updates and additions
 ![](http://atomicdesign.bradfrost.com/images/content/this-is-the-web-2.png)
 
+# The decision process used to manage updates and additions
 ![](http://atomicdesign.bradfrost.com/images/content/pattern-addition-flowchart.png)
