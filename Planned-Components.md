@@ -2,4 +2,4 @@ These are planned and are therefore not available in the _Components_ section of
 
 Component | Directory | Status | Comments
 ------------ | -------------  | ------------- | -------------  
-Snackbar | activenavitem/ | **tbd** |  [could we use this ?](https://jamesmfriedman.github.io/rmwc/snackbars)
+Snackbar | snackbar/ | **tbd** |  [could we use this ?](https://jamesmfriedman.github.io/rmwc/snackbars)
