@@ -8,7 +8,7 @@ Component | Directory | Status | Comments
 ------------ | -------------  | ------------- | -------------  
 ActiveNavItem | activenavitem/ | **tbd** |
 AvailableProps | availableprops/ | **tbd** |
-ElementLoader | elementloader/ | ready | 
+ElementFader | elementfader/ | ready | 
 HyperLinkable | hyperlinkable/ | **tbd** | prototype on [Codesandbox](https://codesandbox.io/s/40vx21xlp0)
 LoadableChunk | bundle/ | **tbd** |
 LoaderWidget | bundle/ | **tbd** |
